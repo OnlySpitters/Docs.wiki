@@ -4,4 +4,4 @@
 ### Amazon SNS 
 
 ##DataBase
-### PostGRESQL
+### Postgresql
